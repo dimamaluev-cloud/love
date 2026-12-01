@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Как зовут твоего парня? 💗</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+font-family:Arial,sans-serif;background:linear-gradient(135deg,#ffe4ec,#f7c8ff);color:#54234a;padding:20px}
+.card{background:#ffffffdf;padding:30px 24px;border-radius:25px;box-shadow:0 12px 35px #a44a7750;
+width:min(90%,420px);text-align:center}
+h1{font-size:28px;margin-top:0}
+button{display:block;width:100%;margin:12px 0;padding:15px;border:0;border-radius:14px;
+background:#f6d5e8;color:#702b58;font-size:18px;font-weight:bold;cursor:pointer}
+button:hover{background:#edb9d8}
+#result{font-weight:bold;font-size:20px;margin-top:18px;min-height:28px}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>Как зовут твоего парня? 💗</h1>
+<p>Выбери одно имя:</p>
+<button onclick="check('Артём')">Артём</button>
+<button onclick="check('Максим')">Максим</button>
+<button onclick="check('Дима')">Дима</button>
+<button onclick="check('Александр')">Александр</button>
+<button onclick="check('Илья')">Илья</button>
+<div id="result"></div>
+</div>
+<script>
+function check(name){
+ if(name==='Дима'){window.location.href='fate.html';}
+ else{document.getElementById('result').textContent='Попробуйте ещё раз 😜';}
+}
+</script>
+</body>
+</html>
